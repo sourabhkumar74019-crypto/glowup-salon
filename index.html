@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glamora Beauty Salon</title>
+<meta name="description" content="Hair, skin, nails and makeup at Glamora Beauty Salon.">
+<link rel="icon" href="images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#home">Glamora</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="nav"><a href="#about">About</a><a href="#shades">Nail shades</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a class="btn" href="#book">Book now</a></nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="split hero">
+  <div>
+    <h1>Thoda waqt, sirf apne liye.</h1>
+    <p class="lead">Hair, skin, nails and makeup in one calm place.</p>
+    <a class="btn light" href="#book">Book an appointment</a>
+    <a class="btn ghost" href="#looks">Explore services</a>
+  </div>
+  <img class="arch" src="images/hero.jpg" alt="Rose velvet salon chair facing an arched brass mirror" width="1200" height="1500">
+</section>
+
+<!-- INTERACTIVE SERVICES -->
+<section id="looks" class="split">
+  <img id="look-img" class="arch" src="images/hair.jpg" alt="Hair wash basin with rolled towels">
+  <div>
+    <h2>Aaj kya karwana hai?</h2>
+    <div class="tabs">
+      <button aria-pressed="true" data-img="hair" data-text="Cut, colour and hair spa, starting with a relaxed wash.">Hair</button>
+      <button aria-pressed="false" data-img="skin" data-text="Facials and clean-ups in a quiet, candle-lit room.">Skin</button>
+      <button aria-pressed="false" data-img="nails" data-text="Manicure, pedicure and nail art in your favourite shade.">Nails</button>
+      <button aria-pressed="false" data-img="makeup" data-text="Party and bridal makeup, planned around your outfit.">Makeup</button>
+    </div>
+    <p id="look-text" class="lead" aria-live="polite">Cut, colour and hair spa, starting with a relaxed wash.</p>
+    <a class="btn" href="#book">Book now</a>
+  </div>
+</section>
+
+<!-- NAIL SHADES -->
+<section id="shades">
+  <h2>Apna nail shade chunein</h2>
+  <p>Shade par tap karein, woh aapki booking mein jud jayega.</p>
+  <div class="shades"><button style="--c:#e3a6a4" aria-pressed="false">Petal</button><button style="--c:#bd7370" aria-pressed="false">Rosewood</button><button style="--c:#a5636f" aria-pressed="false">Mauve</button><button style="--c:#754253" aria-pressed="false">Plum</button><button style="--c:#4a1c28" aria-pressed="false">Wine</button></div>
+  <p id="shade-note" aria-live="polite"></p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="split">
+  <img class="arch" src="images/lounge.jpg" alt="Waiting lounge with a blush armchair and flowers" loading="lazy">
+  <div>
+    <h2>A salon that takes its time with you</h2>
+    <p><span class="ph">Salon ki kahani: kab aur kaise shuru hua</span></p>
+    <p><span class="ph">Team: naam aur experience</span></p>
+    <p><span class="ph">Hygiene aur products ke brands</span></p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services and prices</h2>
+  <div class="grid four"><div class="card"><h3>Hair</h3><ul><li><span>Haircut & styling</span><span class="ph">Price</span></li><li><span>Hair colour</span><span class="ph">Price</span></li><li><span>Hair spa</span><span class="ph">Price</span></li></ul></div><div class="card"><h3>Skin</h3><ul><li><span>Facial</span><span class="ph">Price</span></li><li><span>Clean-up</span><span class="ph">Price</span></li><li><span>Threading</span><span class="ph">Price</span></li></ul></div><div class="card"><h3>Nails</h3><ul><li><span>Manicure</span><span class="ph">Price</span></li><li><span>Pedicure</span><span class="ph">Price</span></li><li><span>Nail art</span><span class="ph">Price</span></li></ul></div><div class="card"><h3>Makeup</h3><ul><li><span>Party makeup</span><span class="ph">Price</span></li><li><span>Bridal makeup</span><span class="ph">Price</span></li></ul></div></div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2>Salon ke andar</h2>
+  <div class="grid three"><button class="shot"><img src="images/hero.jpg" alt="Styling station" loading="lazy"><span>Styling station</span></button><button class="shot"><img src="images/skin.jpg" alt="Treatment room" loading="lazy"><span>Treatment room</span></button><button class="shot"><img src="images/nails.jpg" alt="Nail bar" loading="lazy"><span>Nail bar</span></button><button class="shot"><img src="images/makeup.jpg" alt="Makeup vanity" loading="lazy"><span>Makeup vanity</span></button><button class="shot"><img src="images/hair.jpg" alt="Hair wash" loading="lazy"><span>Hair wash</span></button><button class="shot"><img src="images/lounge.jpg" alt="Lounge" loading="lazy"><span>Lounge</span></button></div>
+  <dialog id="viewer"><img alt=""><form method="dialog"><button class="btn">Close</button></form></dialog>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <h2>Client reviews</h2>
+  <div class="grid three"><blockquote class="card"><p><span class="ph">Asli customer review 1</span></p><cite><span class="ph">Customer name</span></cite></blockquote><blockquote class="card"><p><span class="ph">Asli customer review 2</span></p><cite><span class="ph">Customer name</span></cite></blockquote><blockquote class="card"><p><span class="ph">Asli customer review 3</span></p><cite><span class="ph">Customer name</span></cite></blockquote></div>
+</section>
+
+<!-- BOOKING -->
+<section id="book">
+  <h2>Book your visit</h2>
+  <form id="form">
+    <label>Name<input name="name" required minlength="2" autocomplete="name"></label>
+    <label>Phone<input name="phone" type="tel" required pattern="\+?[0-9][0-9 \-]{6,17}" autocomplete="tel"></label>
+    <label>Service<select name="service" required><option value="">Choose a service</option><option>Haircut & styling</option><option>Hair colour</option><option>Hair spa</option><option>Facial</option><option>Clean-up</option><option>Threading</option><option>Manicure</option><option>Pedicure</option><option>Nail art</option><option>Party makeup</option><option>Bridal makeup</option></select></label>
+    <label>Date<input name="date" type="date" required></label>
+    <label>Time<input name="time" type="time" required></label>
+    <label>Notes (optional)<textarea name="notes" maxlength="500" rows="1"></textarea></label>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="narrow">
+  <h2>Questions</h2>
+  <details><summary>How do I book?</summary><p>Fill in the booking form. WhatsApp opens with your message ready; press send. The salon’s reply confirms your slot.</p></details><details><summary>What are your opening hours?</summary><p><span class="ph">Opening hours</span></p></details><details><summary>Do you take walk-ins?</summary><p><span class="ph">Walk-in policy</span></p></details><details><summary>Which payment methods do you accept?</summary><p><span class="ph">Cash, UPI, card</span></p></details><details><summary>Can I cancel or reschedule?</summary><p><span class="ph">Cancellation policy</span></p></details>
+</section>
+</main>
+
+<!-- CONTACT -->
+<footer id="contact">
+  <h2>Come and see us</h2>
+  <p>Address: <span class="ph">Salon address</span></p>
+  <p>Phone: <span class="ph">Phone number</span></p>
+  <p>Email: <span class="ph">Email</span></p>
+  <p>Hours: <span class="ph">Opening hours</span></p>
+  <p><small>© <span id="year"></span> Glamora Beauty Salon</small></p>
+</footer>
+
+<a class="float" href="#book">Book now</a>
+<script src="script.js"></script>
+</body>
+</html>

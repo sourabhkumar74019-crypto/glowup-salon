@@ -1,0 +1,90 @@
+/* Colors yahan se badlein */
+:root { --bg:#f6ede2; --card:#fdf8f1; --text:#3d2329; --plum:#5c2a37; --gold:#a98245; --line:#e3d0bc; --rose:#ebd3cc; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Jost, sans-serif; }
+h1, h2, h3, .logo { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.1; }
+h1 { font-size: clamp(3rem, 8vw, 5.5rem); margin: 0; }
+h2 { font-size: clamp(2.2rem, 5vw, 3rem); margin: 0 0 28px; }
+h3 { font-size: 1.8rem; margin: 0; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* Header */
+header { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; padding: 14px 6%; background: var(--bg); border-bottom: 1px solid var(--line); }
+.logo { font-size: 2rem; color: var(--plum); }
+nav { display: flex; align-items: center; gap: 24px; }
+#menu { display: none; border: 0; background: none; font-size: 1.6rem; color: var(--plum); }
+.btn { display: inline-block; background: var(--plum); color: #fff; border: 1px solid var(--plum); border-radius: 99px; padding: 11px 24px; font: inherit; cursor: pointer; }
+.btn.outline { background: none; color: var(--plum); }
+
+/* Layout */
+section, footer { padding: 70px max(6%, (100% - 1100px) / 2); }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.lead { font-size: 1.2rem; }
+.arch { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 22% center; border-radius: 300px 300px 12px 12px; }
+.arch.wide { object-position: center; }
+.grid { display: grid; gap: 18px; }
+.four { grid-template-columns: repeat(4, 1fr); }
+.three { grid-template-columns: repeat(3, 1fr); }
+.three img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+.card { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 22px; }
+.card ul { list-style: none; padding: 0; }
+.card li { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding: 8px 0; border-top: 1px solid var(--line); }
+.ph { font-size: .85rem; border: 1px dashed var(--gold); border-radius: 4px; padding: 1px 8px; }
+
+/* Form, FAQ, Footer */
+#form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 760px; }
+label { display: grid; gap: 4px; }
+input, select, textarea { width: 100%; padding: 11px; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); }
+#form .btn { grid-column: 1 / -1; }
+.narrow { max-width: 860px; margin: auto; }
+details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+summary { cursor: pointer; font-weight: 500; }
+footer { background: var(--plum); color: #fff; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* Tablet aur mobile */
+@media (max-width: 900px) {
+  #menu { display: block; }
+  nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--card); padding: 18px; }
+  nav.open { display: flex; }
+  .four, .three { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .split, .four, #form { grid-template-columns: 1fr; }
+  section, footer { padding-top: 48px; padding-bottom: 48px; }
+}
+
+/* Naya design: photos ke rang */
+.hero { background: var(--plum); color: #fbeee6; min-height: 88vh; }
+.hero .arch { border: 1px solid var(--gold); padding: 10px; max-width: 480px; justify-self: center; object-position: center; }
+.btn.light { background: #fbeee6; border-color: #fbeee6; color: var(--plum); }
+.btn.ghost { border-color: var(--gold); background: none; }
+#looks .arch { max-width: 440px; object-position: center; }
+#looks .arch.fade { opacity: .3; }
+#look-img { transition: opacity .25s; }
+.tabs, .shades { display: flex; flex-wrap: wrap; gap: 10px; }
+.tabs button { font: inherit; padding: 8px 22px; border: 1px solid var(--plum); border-radius: 99px; background: none; color: var(--plum); cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--plum); color: #fff; }
+#shades { background: var(--rose); text-align: center; }
+.shades { justify-content: center; gap: 22px; }
+.shades button { font: inherit; color: var(--text); background: none; border: 0; cursor: pointer; }
+.shades button::before { content: ""; display: block; width: 68px; height: 108px; margin-bottom: 8px; border-radius: 40px 40px 10px 10px; background: var(--c); border: 3px solid #fff8; transition: transform .2s; }
+.shades button:hover::before, .shades button[aria-pressed="true"]::before { transform: translateY(-8px); border-color: var(--gold); }
+.shot { position: relative; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.shot span { position: absolute; left: 10px; bottom: 10px; background: var(--card); color: var(--text); border-radius: 99px; padding: 2px 14px; font: 500 14px Jost, sans-serif; }
+dialog { border: 0; border-radius: 12px; padding: 12px; background: var(--card); text-align: center; }
+dialog::backdrop { background: #2a1218dd; }
+dialog img { max-height: 75vh; margin: 0 auto 10px; }
+.float { display: none; }
+@media (max-width: 620px) {
+  .hero .arch { max-width: 330px; }
+  .float { display: block; position: fixed; right: 16px; bottom: 16px; z-index: 6; background: var(--plum); color: #fff; border: 1px solid var(--gold); border-radius: 99px; padding: 12px 24px; }
+  footer { padding-bottom: 90px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* Fix: photo ki height width ke hisaab se rahe */
+.arch { height: auto; }
+.hero { min-height: 0; }
